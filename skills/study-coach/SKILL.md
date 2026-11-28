@@ -18,6 +18,8 @@ The work is split into six skills. Use them in this order, but skip a step when 
 | 5 | `study-practice` | Variants, mocks, marking, verified numbers: `study/practice/` |
 | 6 | `study-plan` | Day-by-day plan from the exam date: `study/plan.md` |
 
+**Studying for a degree or a semester of courses rather than one exam?** Start with `study-course`: it sets up `SEMESTER.md` and one folder per course, then uses these same skills inside each course. For readings use `study-papers`, for reports `study-write`, for programming work `study-code`.
+
 ## 1. Intake (ask once, in one message, at most five questions)
 1. Which exam or course, and which level or paper?
 2. Exam date and hours available per day (and any days off).

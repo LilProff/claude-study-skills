@@ -1,11 +1,13 @@
 {
   "name": "study-skills",
-  "owner": { "name": "claude-study-skills contributors" },
+  "owner": {
+    "name": "claude-study-skills contributors"
+  },
   "plugins": [
     {
       "name": "study-skills",
       "source": "./",
-      "description": "Study faster with Claude Code: ingest materials, map what is examined, step-by-step lessons, flashcards, acronyms, verified practice and a study plan."
+      "description": "Study faster with Claude Code: ingest your materials, map what is examined, step-by-step lessons, flashcards, acronyms, verified practice, study plans, plus semester and course setup, research papers with checked references, and coaching on reports and programming assignments."
     }
   ]
 }
